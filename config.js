@@ -144,10 +144,10 @@ window.SALON_CONFIG = {
     },
   ],
 
-  // 9. CONEXIÓN A SUPABASE (OPCIONAL: DEJA VACÍO "" PARA MODO LOCAL)
+  // 9. CONEXIÓN A SUPABASE (CONECTADO EN TIEMPO REAL)
   supabase: {
-    url: '',                       // Ej: 'https://xxxxxxxx.supabase.co'
-    publishableKey: '',            // Ej: 'sb_publishable_...'
-    tablePrefix: 'jennifer_',      // Prefijo único de tablas (coincide con supabase-setup.sql)
+    url: 'https://rokingxcodojknynbcnm.supabase.co',
+    publishableKey: 'sb_publishable_L-m3KgtMrOj-quS-BizIWQ_8dtGD_Bn',
+    tablePrefix: 'jennifer_',      // Prefijo único de tablas (separado de otras clientas)
   },
 };
