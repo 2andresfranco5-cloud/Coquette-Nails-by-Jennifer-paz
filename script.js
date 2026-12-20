@@ -212,7 +212,7 @@
   // =========================================================================
   async function syncFromSupabase(silent = true) {
     if (!db) {
-      setCloudBadge('💾 Modo local (configura Supabase en config.js)');
+      setCloudBadge('💾 Modo local');
       return false;
     }
 
@@ -287,18 +287,18 @@
       }
 
       isCloudConnected = true;
-      setCloudBadge('☁️ Conectado en tiempo real (Supabase)');
+      setCloudBadge('☁️ Sincronizado en tiempo real');
       saveCache();
       refreshClientView();
       renderChatChips();
       if (isOwnerAuthenticated) refreshOwnerDashboard();
-      if (!silent) showToast('Datos sincronizados con Supabase ☁️');
+      if (!silent) showToast('Datos sincronizados en la nube ☁️');
       return true;
     } catch (err) {
       console.error('Error sincronizando con Supabase:', err);
       isCloudConnected = false;
       setCloudBadge('⚠️ Sin conexión (usando caché local)');
-      if (!silent) showToast('No se pudo sincronizar con Supabase');
+      if (!silent) showToast('No se pudo sincronizar con la nube');
       return false;
     }
   }
